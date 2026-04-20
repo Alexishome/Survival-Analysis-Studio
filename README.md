@@ -1,6 +1,6 @@
 # Survival Analysis Studio
 
-This project was developed for Final Project Option 1. It is an R Shiny app that lets a user upload a CSV file and automatically generate the core survival-analysis outputs required in the assignment:
+This project was developed Survival Analysis. It is an R Shiny app that lets a user upload a CSV file and automatically generate the core survival-analysis outputs required in the assignment:
 
 - an overall Kaplan-Meier curve
 - Kaplan-Meier curves stratified by major covariates
